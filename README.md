@@ -1,11 +1,7 @@
-# Yubo Dong — academic homepage
+# Yubo Dong · Academic homepage
 
-Static GitHub Pages homepage: https://cnsdqd-dyb.github.io/
+[Personal homepage](https://cnsdqd-dyb.github.io/) · [WorkShare project collection](https://cnsdqd-dyb.github.io/workshare/)
 
-Edit index.html for content and style.css for styling. No build step or dependencies. Research links refer to public publications and original project repositories. Collaboration, reviewer service and honors were supplied by the owner; award dates have intentionally been omitted until confirmed.
+This is a static GitHub Pages site. Edit the biography, publications, bibliography entries and service record in index.html. Each publication has a stable fragment identifier and one or more research topics. Paper links point to publishers or public preprints. Project links open WorkShare.
 
-Layout references: https://longxiang-ai.github.io/ (personal research hierarchy), https://longxiang-ai.github.io/TSGS/ and https://longxiang-ai.github.io/TransNormal/ (project documentation hierarchy). This implementation uses original markup and styling and no copied personal text, portraits or logos.
-
-The portfolio adds an original reasoning-graph animation, rotating introduction, pause control and a persistent light/dark theme. Edit portfolio.css and portfolio.js for these features. Doctoral enrollment in 2023 was confirmed by the owner.
-
-The current homepage uses a white academic layout with original research figures and includes first-authored and coauthored work. Preview sources are documented in assets/SOURCES.md.
+The active styles and interactions live in academic.css and academic.js. The site needs no build step. Run a local static server from the repository root to preview changes. Check the figure sources in assets/SOURCES.md before replacing a preview.
