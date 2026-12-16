@@ -2,6 +2,7 @@
 
 The files in figures/ are compressed previews of author figures. The same assets are used on [WorkShare](https://github.com/cnsdqd-dyb/workshare/tree/master/assets/figures).
 
+- [MG4D](https://cnsdqd-dyb.github.io/MG4D/media/showcase.jpg) · Trajectory preview from the public project page
 - [DiCa](https://cnsdqd-dyb.github.io/workshare/dica/DiCa.pdf) · Figure 1, author-supplied teaser
 - [MessageSieve](https://aclanthology.org/2026.emnlp-main.2179.pdf) · Figure 2, page 3
 - [StructSVG](https://sa2026.conference-schedule.org/presentation/?id=papers_2622&sess=sess149) · Method diagram embedded in the authors’ presentation, also shown in their [overview](https://github.com/sealost/StructSVG/blob/main/assets/videos/structsvg-overview.mp4)

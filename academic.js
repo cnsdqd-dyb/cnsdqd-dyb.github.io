@@ -48,8 +48,10 @@ function showDetails(paper, citation) {
 if (dialog.showModal) {
   for (const paper of papers) {
     const cite = paper.querySelector('.cite');
-    cite.hidden = false;
-    cite.addEventListener('click', () => showDetails(paper, true));
+    if (cite) {
+      cite.hidden = false;
+      cite.addEventListener('click', () => showDetails(paper, true));
+    }
     paper.querySelector('.figure').addEventListener('click', e => {
       if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
       e.preventDefault();
